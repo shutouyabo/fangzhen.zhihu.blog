@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#d65713" stroke-width="1.6"/>
+
+<rect x="62" y="54" width="276" height="158" rx="6" fill="#e8dfd0" stroke="#7a684e" stroke-width="2"/>
+<path d="M78 76h244M78 76v118" stroke="#9c8a70" stroke-width="4"/>
+<rect x="150" y="76" width="24" height="92" fill="#8ba2ad" stroke="#4d626c"/>
+<rect x="128" y="152" width="68" height="22" rx="3" fill="#556b78" stroke="#2e3f49"/>
+<path d="M162 174v26l-8 12h16l-8-12" fill="#c96a2b"/>
+<rect x="104" y="184" width="192" height="20" rx="3" fill="#9fb4bd" stroke="#4d626c" stroke-width="1.6"/>
+<path d="M126 184v20M148 184v20M170 184v20M192 184v20M214 184v20M236 184v20M258 184v20" stroke="#4d626c" stroke-width="1"/>
+<rect x="184" y="184" width="46" height="12" fill="#d6955b" stroke="#8a5224"/>
+<path d="M330 214h36m0 0l-8-6m8 6l-8 6M330 214v-36m0 0l-6 8m6-8l6 8" stroke="#d65713" stroke-width="2"/>
+<text x="366" y="218" font-size="8" font-family="monospace" fill="#d65713">XY</text>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">G-CODE · 3 AXIS</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Spindle / Feed Rate</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

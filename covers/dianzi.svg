@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#1766df" stroke-width="1.6"/>
+
+<path d="M84 180 H144 M184 180 H286 V72 H232 M116 72 H84 V180" fill="none" stroke="#9a6c3a" stroke-width="3" stroke-linecap="round"/>
+<rect x="144" y="160" width="40" height="40" rx="4" fill="#e6eef4" stroke="#5c6b7a" stroke-width="1.5"/>
+<rect x="144" y="160" width="26" height="40" rx="3" fill="#8bc34a" stroke="#4f7a24"/>
+<text x="164" y="184" text-anchor="middle" font-size="12" fill="#1f3a1a" font-weight="bold">+</text>
+<rect x="116" y="48" width="68" height="24" rx="3" fill="#d7c49a" stroke="#8a6d3b" stroke-width="1.5"/>
+<circle cx="150" cy="42" r="22" fill="#fff3b0" stroke="#b78b2a" stroke-width="1.6"/>
+<path d="M150 20v44M128 42h44M134 26l32 32M166 26l-32 32" stroke="#d9a72b" stroke-width="1"/>
+<path d="M150 42 l-9-15 m9 15 l10-14 m-10 14 l-3 18 m3-18 l11 15" fill="none" stroke="#e09a1f" stroke-width="1.4"/>
+<rect x="248" y="140" width="48" height="24" rx="3" fill="#f6e8cf" stroke="#8a6d3b"/>
+<path d="M256 152h32" stroke="#5a4a32" stroke-width="2"/>
+<path d="M84 118 h32 l12-10 12 20 12-10 h32" fill="none" stroke="#1766df" stroke-width="2"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">V = I × R</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Ammeter · 0.42 A</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

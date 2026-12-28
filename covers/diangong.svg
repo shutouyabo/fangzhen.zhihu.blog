@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#b75a07" stroke-width="1.6"/>
+
+<rect x="42" y="56" width="96" height="148" rx="6" fill="#e0e8ee" stroke="#5c6b78" stroke-width="2"/>
+<rect x="56" y="74" width="68" height="40" rx="3" fill="#fffaf0" stroke="#5c6b78"/>
+<path d="M68 94h44" stroke="#c51f48" stroke-width="2"/>
+<rect x="56" y="130" width="24" height="24" rx="2" fill="#f0b429" stroke="#8a6314"/>
+<rect x="100" y="130" width="24" height="24" rx="2" fill="#f0b429" stroke="#8a6314"/>
+<path d="M138 94 H236 V66 H286 M236 94 V142 H286 M138 156 H200" fill="none" stroke="#c51f48" stroke-width="2.4"/>
+<path d="M138 174 H328" fill="none" stroke="#5c6b78" stroke-width="2.4"/>
+<circle cx="286" cy="66" r="14" fill="#fff3b0" stroke="#b78b2a" stroke-width="1.6"/>
+<path d="M286 52v28M272 66h28" stroke="#d9a72b"/>
+<rect x="286" y="130" width="44" height="24" rx="3" fill="#8fa3ad" stroke="#4d626c"/>
+<circle cx="300" cy="142" r="6" fill="#e2e8f0"/><circle cx="318" cy="142" r="6" fill="#e2e8f0"/>
+<rect x="200" y="140" width="24" height="22" rx="3" fill="#f6e8cf" stroke="#8a6d3b"/>
+<path d="M206 151h12" stroke="#5a4a32" stroke-width="2"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">WIRING · 220V</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Light / Motor / Fault</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

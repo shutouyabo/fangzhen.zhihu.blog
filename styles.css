@@ -1,0 +1,102 @@
+/* 仿真ORG 主页形式静态复刻 · 原创样式实现 */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  min-height:100vh;
+  background:linear-gradient(#eaf2ff,#f6f9fd 600px);
+  color:#122948;
+  font:15px "Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+}
+header,main{width:min(1140px,92%);margin:auto}
+.icon-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* 顶部品牌 */
+header{height:84px;display:flex;align-items:center;gap:12px;position:relative;font-size:25px;font-weight:bold;letter-spacing:1px}
+header:before{content:"";width:39px;height:39px;background:#145fed;border-radius:12px;box-shadow:0 5px 12px #165ad82b}
+.logo-wave{position:absolute;left:5px;width:29px;height:29px}
+header b{color:#1661db}
+header small{margin-left:auto;font:14px "Microsoft YaHei",sans-serif;letter-spacing:1px;color:#536784;font-weight:400}
+
+/* 深蓝示波器 Banner */
+section{
+  position:relative;overflow:hidden;isolation:isolate;
+  background:radial-gradient(ellipse at 78% 120%,#087cb6,transparent 51%),linear-gradient(112deg,#091d43,#12489d);
+  box-shadow:0 14px 30px -16px #0c3978a8;
+  border-radius:22px;padding:46px 5%;color:#fff;
+}
+section:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(#98dcff55 1px,transparent 1.3px) 0 0/18px 18px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 32%,#000);
+  mask-image:linear-gradient(90deg,transparent 32%,#000);
+}
+.scope-art{position:absolute;right:0;top:0;width:50%;height:100%;filter:drop-shadow(0 12px 10px #03153166)}
+em{font:bold 13px monospace;color:#65e8da;letter-spacing:3px;font-style:normal}
+em:before{content:"";display:inline-block;width:28px;height:2px;background:currentColor;vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(28px,4vw,48px);margin:14px 0;letter-spacing:2px}
+section p{max-width:54%;margin:0;color:#d2e6ff;line-height:1.8}
+
+/* 分类工具条 */
+.toolbar{display:flex;align-items:center;justify-content:space-between;margin:34px 0 18px;gap:12px}
+h2{margin:0;font-size:22px;display:flex;align-items:center;gap:12px}
+h2:before{content:"";width:5px;height:22px;background:#1766ef;border-radius:4px}
+.filters{display:flex;flex-wrap:wrap;gap:4px}
+.filters button{font:inherit;font-size:14px;padding:8px 16px;background:transparent;color:#435977;border:0;border-radius:20px;cursor:pointer;transition:.15s}
+.filters button:hover{background:#dfebfc}
+.filters button[aria-pressed=true]{background:#155eda;color:#fff;box-shadow:0 4px 10px #155eda2b}
+.note{font-size:12px;color:#586e89;margin:-4px 0 16px}
+
+/* 项目卡片网格 */
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:32px}
+.project:not([hidden]){display:flex;flex-direction:column;min-width:0}
+.card{
+  position:relative;flex:1;display:flex;flex-direction:column;
+  overflow:hidden;background:linear-gradient(145deg,color-mix(in srgb,var(--ink) 4%,#fff),#fff 60%);
+  border:1px solid #dee6f1;border-bottom:0;border-radius:16px 16px 0 0;
+  color:#566980;text-decoration:none;font-size:14px;line-height:1.55;
+  box-shadow:0 5px 14px #223f6a09;transition:.2s;
+}
+.card:after{
+  content:"↗";position:absolute;right:10px;top:10px;
+  width:30px;height:30px;line-height:30px;text-align:center;font:18px Arial;
+  background:#fffffff2;color:var(--ink);border-radius:50%;box-shadow:0 2px 8px #21395822;
+}
+.card:hover,.card:focus-visible{border-color:var(--ink);box-shadow:0 8px 24px #102d5714;transform:translateY(-3px)}
+.card:hover:after,.card:focus-visible:after{background:var(--ink);color:#fff}
+.card img{display:block;width:100%;height:auto;aspect-ratio:20/13;object-fit:cover;border-bottom:1px solid #e7edf4}
+.card-body{display:flex;align-items:flex-start;gap:10px;padding:14px 16px 15px}
+.badge{
+  width:34px;height:34px;flex:none;padding:7px;margin-top:2px;
+  border-radius:10px;background:var(--ink);stroke:#fff;fill:none;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round;box-shadow:0 5px 12px color-mix(in srgb,var(--ink) 22%,transparent);
+}
+.card-text{min-width:0}
+.card-text strong{display:block;font-size:17px;line-height:1.4;color:#132d50;margin:0 0 5px}
+.description{display:block;font-size:13px;color:#566980}
+
+/* 热度条 */
+.metrics{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:6px 12px;color:#536784;font-size:13px;
+  border:1px solid #dee6f1;border-radius:0 0 16px 16px;background:#fff;
+}
+.metrics button{font:inherit;font-size:14px;padding:6px 10px;color:#566980;background:#f1f5fb;border:0;border-radius:14px;cursor:pointer;transition:.15s}
+.metrics button:hover{background:#ffe3ea;color:#c51f48}
+.metrics button[aria-pressed=true]{background:#ffebef;color:#c51f48}
+
+footer{text-align:center;color:#61738c;font:12px Arial;letter-spacing:2px;padding:0 0 24px}
+
+@media(max-width:960px){nav{grid-template-columns:repeat(2,1fr)}.scope-art{width:42%}}
+@media(max-width:900px){.toolbar{display:block}.filters{margin-top:12px}}
+@media(max-width:700px){
+  .scope-art{display:block;position:relative;width:100%;height:120px;margin:12px auto -14px}
+  section{padding:28px 6%}section p{max-width:100%;font-size:14px}h1{margin:10px 0}
+  header{height:68px}header small{font-size:12px;letter-spacing:0}
+  .toolbar{margin:24px 0 14px}.filters{justify-content:space-between}
+  .filters button{padding:7px 1.3vw;font-size:13px}
+  nav{gap:10px}.card-body{padding:10px 12px 12px}.card-text strong{font-size:15px}.description{font-size:12px}
+  .card:after{display:none}.metrics{padding:4px 6px;font-size:12px}.metrics button{padding:7px 5px;font-size:13px}
+}
+@media(max-width:520px){.filters{display:grid;grid-template-columns:repeat(4,1fr)}.filters button{padding:8px 0;font-size:12px}}
+@media(max-width:420px){nav{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}

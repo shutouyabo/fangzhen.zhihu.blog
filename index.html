@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仿真ORG · 在线仿真实验平台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 图标符号库 -->
+<svg class="icon-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="10" rx="2"/><path d="M17 10h4v5M7 7V4h5v3M6 17v3M15 17v3"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h10"/><circle cx="17" cy="12" r="1"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 4h3l2 11h11l2-8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 14 5 9h12l3 5M2 14h20v4H2z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2 19 7-11 4 6 3-4 6 9z"/><circle cx="17" cy="6" r="2"/></symbol>
+  <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></symbol>
+  <symbol id="i-pendulum" viewBox="0 0 24 24"><path d="M4 4h16M12 4v2M12 6l6 12"/><circle cx="18" cy="18" r="2.5"/><path d="M4 20h16"/></symbol>
+  <symbol id="i-belt" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="4"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 16v4M18 16v4M4 20h16"/></symbol>
+  <symbol id="i-ladder" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18M7 5v14M15 12v7"/><path d="m14 15 3 3-3-1"/></symbol>
+  <symbol id="i-meter" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M8 6h8v5H8zM12 16l3-3"/><circle cx="12" cy="16" r="1"/></symbol>
+  <symbol id="i-print3d" viewBox="0 0 24 24"><path d="M4 3v18M20 3v18M4 17h16M12 3v8M9 11h6v2H9zM8 13h8v2H8zM9 15h6v2H9z"/></symbol>
+  <symbol id="i-cnc" viewBox="0 0 24 24"><path d="M3 4v16h18M9 4v8M6 12h6v3M15 17h6"/><path d="m20 17-2-2m2 2-2 2"/></symbol>
+  <symbol id="i-lathe" viewBox="0 0 24 24"><path d="M2 17h20M4 17v3M20 17v3M5 9h5v8H5zM10 12h7v3h-7zM17 8h4v9h-4z"/><circle cx="7.5" cy="13" r="2"/></symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="10" r="7"/><path d="M12 3v14M5 10h14M7 5l10 10M17 5 7 15M12 17l-4 4M12 17l4 4M6 21h12"/></symbol>
+  <symbol id="i-wire" viewBox="0 0 24 24"><path d="M3 5h6v6h6V5h6M3 19h6v-6h6v6h6"/><circle cx="12" cy="11" r="1.5"/></symbol>
+</svg>
+
+<header>
+  <svg class="logo-wave" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15h5l3-8 5 16 4-11 3 3h6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span>仿真 <b>ORG</b></span>
+  <small>在线仿真实验平台</small>
+</header>
+
+<main>
+  <!-- 深蓝示波器 Banner -->
+  <section class="hero">
+    <em>SIMULATION LAB</em>
+    <h1>在线仿真实验室</h1>
+    <p>搭电路、编程序、探索机械与科学，在浏览器里动手做实验。</p>
+    <svg class="scope-art" viewBox="0 0 540 240" aria-hidden="true">
+      <defs>
+        <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" opacity=".35" stroke="#71beff" fill="none"/></pattern>
+      </defs>
+      <g stroke="#9cdcff" stroke-width="2" transform="translate(68 25) skewX(-9)">
+        <rect x="5" y="8" width="390" height="190" rx="18" fill="#071d43" stroke="#528cda"/>
+        <rect x="0" y="0" width="390" height="190" rx="18" fill="#072c61"/>
+        <rect x="18" y="18" width="288" height="154" rx="8" fill="url(#grid)"/>
+        <path d="M18 96H306M162 18V172" opacity=".45"/>
+        <path d="M18 96q36-110 72 0t72 0 72 0 72 0" stroke="#60ffda" stroke-width="4" fill="none"/>
+        <path d="M18 134h36V62h72v72h72V62h72v72h36" stroke="#ffc862" fill="none"/>
+        <path d="M30 96H294M162 28V166" stroke-dasharray="1 11" stroke-width="6"/>
+        <g fill="#91d7ff" font-family="monospace" font-size="10" stroke="none"><text x="30" y="36">CH1  2V</text><text x="242" y="36">1ms/div</text></g>
+        <g transform="translate(322 28)">
+          <circle cx="28" cy="28" r="24" fill="#0a3066" stroke="#66b9ff" stroke-width="2"/>
+          <path d="M28 28l13-13" stroke="#ffc862" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="28" cy="28" r="3" fill="#fff"/>
+          <circle cx="28" cy="104" r="24" fill="#0a3066" stroke="#66b9ff" stroke-width="2"/>
+          <path d="M28 104l-12-13" stroke="#60ffda" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="28" cy="104" r="3" fill="#fff"/>
+          <path d="M10 152h36" stroke="#60ffda" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </g>
+    </svg>
+  </section>
+
+  <div class="toolbar">
+    <h2>选择仿真项目</h2>
+    <div class="filters" id="filters" aria-label="项目分类"></div>
+  </div>
+  <p class="note">♡ 热度 = 7 天访问次数 + 累计点赞数（静态演示版数据基于原站公开统计；点赞保存在本机浏览器）</p>
+
+  <nav id="projects" aria-label="仿真项目列表">
+    <div class="project" data-group="1"><a class="card" style="--ink:#754aca" data-id="esp32" data-visits="4202" href="https://esp32.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/esp32.svg" alt="ESP32 仿真"><div class="card-body"><svg class="badge"><use href="#i-chip"/></svg><div class="card-text"><strong>ESP32 仿真</strong><span class="description">探索无线通信与物联网</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="1"><a class="card" style="--ink:#1766df" data-id="dianzi" data-visits="2300" href="https://dianzi.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/dianzi.svg" alt="电子仿真"><div class="card-body"><svg class="badge"><use href="#i-bolt"/></svg><div class="card-text"><strong>电子仿真</strong><span class="description">搭建电路，观察信号变化</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="2"><a class="card" style="--ink:#16747d" data-id="neiranjiche" data-visits="1799" href="https://neiranjiche.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/neiranjiche.svg" alt="内燃机车仿真"><div class="card-body"><svg class="badge"><use href="#i-engine"/></svg><div class="card-text"><strong>内燃机车仿真</strong><span class="description">认识机车结构与运行原理</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="1"><a class="card" style="--ink:#008478" data-id="arduino" data-visits="1771" href="https://arduino.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/arduino.svg" alt="Arduino 仿真"><div class="card-body"><svg class="badge"><use href="#i-board"/></svg><div class="card-text"><strong>Arduino 仿真</strong><span class="description">练习编程与元件控制</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+
+    <div class="project" data-group="7"><a class="card" style="--ink:#df510a" data-id="guangbuwan" data-visits="1624" href="https://www.guangbuwan.com/" target="_blank" rel="noopener"><img src="covers/guangbuwan.svg" alt="逛不完仿真购物网"><div class="card-body"><svg class="badge"><use href="#i-cart"/></svg><div class="card-text"><strong>逛不完仿真购物网</strong><span class="description">在 3D 工作台搭建项目，选购 DIY 配件</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="2"><a class="card" style="--ink:#c55917" data-id="zhinengxiaoche" data-visits="1502" href="https://zhinengxiaoche.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/zhinengxiaoche.svg" alt="智能小车仿真"><div class="card-body"><svg class="badge"><use href="#i-car"/></svg><div class="card-text"><strong>智能小车仿真</strong><span class="description">探索小车运动与控制</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="1"><a class="card" style="--ink:#3357bb" data-id="stm32" data-visits="1441" href="https://stm32.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/stm32.svg" alt="STM32 仿真"><div class="card-body"><svg class="badge"><use href="#i-chip"/></svg><div class="card-text"><strong>STM32 仿真</strong><span class="description">学习单片机与外设控制</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="5"><a class="card" style="--ink:#aa4026" data-id="lvyou" data-visits="1071" href="https://lvyou.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/lvyou.svg" alt="仿真旅游网"><div class="card-body"><svg class="badge"><use href="#i-mountain"/></svg><div class="card-text"><strong>仿真旅游网</strong><span class="description">漫游三维景点，听语音讲解</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+
+    <div class="project" data-group="4"><a class="card" style="--ink:#338042" data-id="kexue" data-visits="663" href="https://kexue.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/kexue.svg" alt="小学科学仿真"><div class="card-body"><svg class="badge"><use href="#i-atom"/></svg><div class="card-text"><strong>小学科学仿真</strong><span class="description">动手探索身边的科学现象</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="4"><a class="card" style="--ink:#cd5419" data-id="wuli" data-visits="612" href="https://wuli.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/wuli.svg" alt="中学物理仿真"><div class="card-body"><svg class="badge"><use href="#i-pendulum"/></svg><div class="card-text"><strong>中学物理仿真</strong><span class="description">调节摆长，探索单摆周期的规律</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="6"><a class="card" style="--ink:#147563" data-id="xdc" data-visits="557" href="https://xdc.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/xdc.svg" alt="小钉锤仿真网"><div class="card-body"><svg class="badge"><use href="#i-belt"/></svg><div class="card-text"><strong>小钉锤仿真网</strong><span class="description">观察传送带等机械装备的运转</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="1"><a class="card" style="--ink:#da5c12" data-id="plc" data-visits="516" href="https://plc.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/plc.svg" alt="PLC 学习网"><div class="card-body"><svg class="badge"><use href="#i-ladder"/></svg><div class="card-text"><strong>PLC 学习网</strong><span class="description">编写梯形图，模拟 PLC 输入与输出</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+
+    <div class="project" data-group="3"><a class="card" style="--ink:#7951c8" data-id="gongju" data-visits="515" href="https://gongju.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/gongju.svg" alt="工具仪表仿真学习"><div class="card-body"><svg class="badge"><use href="#i-meter"/></svg><div class="card-text"><strong>工具仪表仿真学习</strong><span class="description">练习仪表读数与测量</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="6"><a class="card" style="--ink:#d85210" data-id="3d" data-visits="421" href="https://3d.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/3d.svg" alt="3D 打印仿真学习网"><div class="card-body"><svg class="badge"><use href="#i-print3d"/></svg><div class="card-text"><strong>3D 打印仿真学习网</strong><span class="description">调节层高和填充率，观察逐层打印</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="6"><a class="card" style="--ink:#d65713" data-id="cnc" data-visits="379" href="https://cnc.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/cnc.svg" alt="CNC 仿真学习网"><div class="card-body"><svg class="badge"><use href="#i-cnc"/></svg><div class="card-text"><strong>CNC 仿真学习网</strong><span class="description">练习三轴控制和数控编程</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="6"><a class="card" style="--ink:#08766b" data-id="chechuang" data-visits="334" href="https://chechuang.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/chechuang.svg" alt="车床仿真学习网"><div class="card-body"><svg class="badge"><use href="#i-lathe"/></svg><div class="card-text"><strong>车床仿真学习网</strong><span class="description">调节主轴转速，练习外圆车削</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+
+    <div class="project" data-group="6"><a class="card" style="--ink:#087c85" data-id="jixie" data-visits="305" href="https://jixie.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/jixie.svg" alt="机械仿真网"><div class="card-body"><svg class="badge"><use href="#i-wheel"/></svg><div class="card-text"><strong>机械仿真网</strong><span class="description">拼装摩天轮，调节转速和座舱数量</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+    <div class="project" data-group="1"><a class="card" style="--ink:#b75a07" data-id="diangong" data-visits="158" href="https://diangong.fangzhen.org/" target="_blank" rel="noopener"><img src="covers/diangong.svg" alt="电工接线仿真网"><div class="card-body"><svg class="badge"><use href="#i-wire"/></svg><div class="card-text"><strong>电工接线仿真网</strong><span class="description">练习照明接线、电机控制与故障排查</span></div></div></a><div class="metrics"><span>项目热度</span><button type="button" aria-pressed="false">♡ —</button></div></div>
+  </nav>
+
+  <footer>FANGZHEN.ORG</footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

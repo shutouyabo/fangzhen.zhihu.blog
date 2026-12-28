@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#008478" stroke-width="1.6"/>
+
+<g transform="translate(58 46) rotate(-6 140 84)">
+  <rect x="8" y="14" width="272" height="150" rx="10" fill="#0f7b9c" stroke="#095870" stroke-width="2"/>
+  <rect x="0" y="56" width="34" height="42" rx="4" fill="#d7dfe5" stroke="#778896"/>
+  <rect x="38" y="22" width="66" height="42" rx="4" fill="#334155"/>
+  {pins(26, 6, 15, 15)}{pins(26, 160, 15, 15)}
+  <rect x="118" y="48" width="64" height="64" rx="4" fill="#1f2937" stroke="#0f172a"/>
+  <text x="150" y="86" text-anchor="middle" font-size="10" font-family="monospace" fill="#d1d5db">ATmega</text>
+  <circle cx="218" cy="52" r="7" fill="#fbbf24"/>
+  <circle cx="218" cy="76" r="5" fill="#ef4444"/>
+  <rect x="232" y="108" width="30" height="30" rx="3" fill="#94a3b8"/>
+  <text x="144" y="140" text-anchor="middle" font-size="11" font-weight="bold" font-family="monospace" fill="#e0f2fe">ARDUINO UNO</text>
+</g>
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">setup() / loop()</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Digital · PWM · I2C</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

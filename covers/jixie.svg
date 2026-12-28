@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#087c85" stroke-width="1.6"/>
+
+<circle cx="200" cy="118" r="78" fill="none" stroke="#087c85" stroke-width="3.5"/>
+<circle cx="200" cy="118" r="64" fill="none" stroke="#9ab9ba" stroke-width="1.2"/>
+<circle cx="200" cy="118" r="10" fill="#d6955b" stroke="#7d4f2b" stroke-width="2"/>
+<g stroke="#087c85" stroke-width="1.8">
+  <path d="M200 118 L200 40 M200 118 L255 63 M200 118 L278 118 M200 118 L255 173 M200 118 L200 196 M200 118 L145 173 M200 118 L122 118 M200 118 L145 63"/>
+</g>
+<g fill="#e8a13a" stroke="#9c5d14" stroke-width="1.3">
+  <rect x="188" y="28" width="24" height="14" rx="3"/><rect x="243" y="51" width="24" height="14" rx="3"/>
+  <rect x="266" y="106" width="24" height="14" rx="3"/><rect x="243" y="161" width="24" height="14" rx="3"/>
+  <rect x="188" y="184" width="24" height="14" rx="3"/><rect x="133" y="161" width="24" height="14" rx="3"/>
+  <rect x="110" y="106" width="24" height="14" rx="3"/><rect x="133" y="51" width="24" height="14" rx="3"/>
+</g>
+<path d="M200 118 L148 214 M200 118 L252 214 M138 214h124" fill="none" stroke="#6d5c46" stroke-width="4" stroke-linecap="round"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">FERRIS WHEEL</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Cabins · Rotation</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

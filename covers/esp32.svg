@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#754aca" stroke-width="1.6"/>
+
+<g transform="translate(70 46) rotate(-10 130 82)">
+  <rect x="10" y="18" width="250" height="150" rx="8" fill="#0f3d5e" stroke="#0a2c46" stroke-width="2"/>
+  <rect x="0" y="74" width="16" height="34" rx="3" fill="#cfd8e0" stroke="#7c8a97"/>
+  <rect x="5" y="80" width="7" height="22" rx="3" fill="#334155"/>
+  <rect x="32" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="47" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="62" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="77" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="92" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="107" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="122" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="137" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="152" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="167" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="182" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="197" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="212" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="227" y="8" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="32" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="47" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="62" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="77" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="92" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="107" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="122" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="137" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="152" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="167" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="182" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="197" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="212" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/><rect x="227" y="164" width="7" height="7" rx="1" fill="#d9ad5c" stroke="#8c6b32" stroke-width=".7"/>
+  <rect x="72" y="42" width="122" height="96" rx="4" fill="#b9c4ce" stroke="#71808f" stroke-width="1.4"/>
+  <path d="M72 42 q0-7 7-7 h14 v7 M102 35 h12 v7 M122 35 h12 v7 M142 35 h12 v7 M162 35 h12 v7 M182 35 h12 v7" fill="none" stroke="#8b99a7" stroke-width="1.4"/>
+  <text x="133" y="94" text-anchor="middle" font-size="18" font-weight="bold" font-family="monospace" fill="#334155">ESP32</text>
+  <text x="133" y="109" text-anchor="middle" font-size="7" font-family="monospace" fill="#475569">WROOM-32</text>
+  <rect x="24" y="48" width="18" height="18" rx="2" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="24" y="124" width="18" height="18" rx="2" fill="#e2e8f0" stroke="#64748b"/>
+  <circle cx="228" cy="52" r="7" fill="#38bdf8" stroke="#bae6fd"/>
+  <text x="135" y="184" text-anchor="middle" font-size="8" font-family="monospace" fill="#bae6fd">DEVKIT V1</text>
+</g>
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">Wi-Fi / BLE · 3.3V</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">GPIO 2 → LED</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

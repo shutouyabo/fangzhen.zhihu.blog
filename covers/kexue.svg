@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#338042" stroke-width="1.6"/>
+
+<path d="M164 72 h72 v96 a36 36 0 0 1-72 0 Z" fill="#dff2f6" stroke="#4d8496" stroke-width="2"/>
+<path d="M168 132 h64 v36 a32 32 0 0 1-64 0 Z" fill="#7cc8d8" opacity=".8"/>
+<path d="M160 72h80" stroke="#4d8496" stroke-width="4" stroke-linecap="round"/>
+<circle cx="186" cy="150" r="8" fill="#fff"/><circle cx="208" cy="164" r="5" fill="#fff"/>
+<path d="M200 72 q-4-34-28-42 M200 72 q24-28 44-26" fill="none" stroke="#4f8a4a" stroke-width="2.5"/>
+<ellipse cx="170" cy="30" rx="14" ry="7" transform="rotate(-24 170 30)" fill="#8bc46a" stroke="#3f7a3a"/>
+<ellipse cx="246" cy="46" rx="14" ry="7" transform="rotate(20 246 46)" fill="#8bc46a" stroke="#3f7a3a"/>
+<circle cx="94" cy="64" r="22" fill="#f6c96b" stroke="#c98a2b"/>
+<path d="M94 30v-8M94 106v-8M60 64h-8M136 64h-8M70 40l-6-6M118 88l6 6M118 40l6-6M70 88l-6 6" stroke="#c98a2b" stroke-width="2"/>
+<rect x="272" y="118" width="72" height="76" rx="5" fill="#f2e2c4" stroke="#9a7b4f"/>
+<path d="M284 142h48M284 158h48M284 174h30" stroke="#9a7b4f"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">OBSERVE · EXPERIMENT</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Nature · Light · Water</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#da5c12" stroke-width="1.6"/>
+
+<rect x="36" y="62" width="106" height="140" rx="6" fill="#dfe5e9" stroke="#5c6b78" stroke-width="2"/>
+<rect x="48" y="78" width="82" height="36" rx="3" fill="#c8dbe7" stroke="#5c6b78"/>
+<text x="89" y="101" text-anchor="middle" font-size="10" font-family="monospace" fill="#264563">PLC</text>
+<g fill="#f0b429"><circle cx="56" cy="136" r="4"/><circle cx="72" cy="136" r="4"/><circle cx="88" cy="136" r="4"/><circle cx="104" cy="136" r="4"/></g>
+<g fill="#63b89b"><circle cx="56" cy="160" r="4"/><circle cx="72" cy="160" r="4"/><circle cx="88" cy="160" r="4"/><circle cx="104" cy="160" r="4"/></g>
+<rect x="164" y="54" width="204" height="156" rx="6" fill="#fffaf0" stroke="#8a7d6a" stroke-width="1.5"/>
+<path d="M178 82h176M178 132h176M178 182h176" fill="none" stroke="#5c6b78" stroke-width="2"/>
+<path d="M198 82v50h44v-50M270 132v50h44v-50" fill="none" stroke="#5c6b78" stroke-width="2"/>
+<path d="M226 82l16-12m-16 12l16 12M294 132l16-12m-16 12l16 12" stroke="#da5c12" stroke-width="1.6"/>
+<rect x="296" y="76" width="30" height="12" fill="#da5c12"/>
+<rect x="296" y="126" width="30" height="12" fill="#da5c12"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">LADDER LOGIC</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">I/O · TIMER · COIL</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>

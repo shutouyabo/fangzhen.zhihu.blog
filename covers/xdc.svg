@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs>
+  <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d9cebb" stroke-width=".5" opacity=".7"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e5"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<rect width="400" height="260" fill="url(#g)"/>
+<rect x="12" y="12" width="376" height="236" rx="6" fill="none" stroke="#cbbda6" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M12 28V12h16M372 12h16v16M388 232v16h-16M28 248H12v-16" fill="none" stroke="#147563" stroke-width="1.6"/>
+
+<rect x="52" y="132" width="296" height="42" rx="21" fill="#d9c6a5" stroke="#7d684a" stroke-width="2"/>
+<circle cx="73" cy="153" r="18" fill="#8fa3ad" stroke="#4d626c" stroke-width="2"/>
+<circle cx="327" cy="153" r="18" fill="#8fa3ad" stroke="#4d626c" stroke-width="2"/>
+<circle cx="73" cy="153" r="6" fill="#e2e8f0"/><circle cx="327" cy="153" r="6" fill="#e2e8f0"/>
+<path d="M73 174v42M327 174v42M60 216h280" stroke="#6d5c46" stroke-width="4" stroke-linecap="round"/>
+<rect x="116" y="86" width="52" height="44" rx="3" fill="#c98b5b" stroke="#7d4f2b" stroke-width="1.6"/>
+<rect x="212" y="70" width="60" height="60" rx="3" fill="#8bb2c4" stroke="#4a7488" stroke-width="1.6"/>
+<path d="M302 124 q18 0 18 12" fill="none" stroke="#147563" stroke-width="2.4"/>
+<path d="M314 130l6 6-8 2" fill="none" stroke="#147563" stroke-width="2.4"/>
+
+<text x="28" y="34" font-size="7.5" font-family="monospace" fill="#6c6254">CONVEYOR · GEARBOX</text><text x="28" y="224" font-size="7.5" font-family="monospace" fill="#6c6254">Speed / Direction</text>
+<text x="374" y="239" text-anchor="end" font-size="7" font-family="monospace" fill="#9c8f7c">SIM · LAB</text>
+</svg>
